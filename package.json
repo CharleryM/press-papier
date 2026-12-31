@@ -1,0 +1,9 @@
+{
+  "name": "press-papier-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "pack": "gnome-extensions pack --force --extra-source=history.js --extra-source=clipboardSection.js -o dist ."
+  }
+}

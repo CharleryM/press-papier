@@ -1,0 +1,50 @@
+/* Section « Presse-papiers » du menu de l'horloge */
+
+.press-papier-section {
+  width: 20em;
+  min-width: 20em;
+  padding: 0.818em;
+  margin: 4px;
+  spacing: 6px;
+  border-radius: 12px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.press-papier-header {
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.7);
+  padding-bottom: 2px;
+}
+
+.press-papier-scroll {
+  max-height: 17em;
+}
+
+.press-papier-list {
+  spacing: 4px;
+}
+
+.press-papier-entry {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background-color: transparent;
+  border: 1px solid transparent;
+  transition-duration: 100ms;
+}
+
+.press-papier-entry:hover,
+.press-papier-entry:focus {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.press-papier-entry:active {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.press-papier-entry-label {
+  color: inherit;
+}
+
+.press-papier-clear-button {
+  border-radius: 999px;
+}

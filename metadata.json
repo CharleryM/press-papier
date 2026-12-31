@@ -1,0 +1,8 @@
+{
+  "uuid": "press-papier@malcolm",
+  "name": "Press Papier",
+  "description": "Ajoute une section Presse-papiers dans le menu de l'horloge de GNOME.",
+  "shell-version": ["50"],
+  "url": "https://github.com/CharleryM/press-papier",
+  "version": 1
+}
