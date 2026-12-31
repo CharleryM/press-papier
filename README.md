@@ -61,7 +61,7 @@ gnome-extensions disable press-papier@malcolm
 
 ### Choix d'intégration
 
-- Le menu reste celui de GNOME : l'extension ne crée ni pop-up séparée ni raccourci maison.
+- Le menu reste celui de GNOME : l'extension ne crée ni pop-up séparée ni raccourci supplémentaire.
 - L'extension ne modifie ni `Super+V` ni le réglage `org.gnome.shell.keybindings` ; GNOME continue
   d'ouvrir son menu et l'extension s'y insère.
 - La section est placée à gauche de la colonne des notifications, dans la zone `calendarArea` du
