@@ -95,6 +95,11 @@ Les tests de la logique d'historique se lancent sans GNOME :
 npm test
 ```
 
+## Contribuer
+
+Les idées d'amélioration, rapports de bugs et *pull requests* sont bienvenus. Voir
+[`CONTRIBUTING.md`](CONTRIBUTING.md) pour les étapes à suivre et les conventions du projet.
+
 ## Structure
 
 - `metadata.json` : métadonnées de l'extension.
@@ -103,6 +108,8 @@ npm test
 - `clipboardSection.js` : section visuelle insérée dans le menu de l'horloge.
 - `stylesheet.css` : style de la section.
 - `tests/` : tests de la logique d'historique.
+- `CONTRIBUTING.md` : guide de contribution.
+- `.github/` : modèles d'*issues* et de *pull requests*.
 - `docs/decisions-techniques.md` : décisions et spécification technique.
 
 ## Licence

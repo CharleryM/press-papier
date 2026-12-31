@@ -1,0 +1,29 @@
+name: Proposer une amélioration
+description: Proposer une nouvelle fonctionnalité ou une amélioration
+title: "[Idée] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Besoin ou problème
+      description: Quel usage ou quel manque motive cette proposition ?
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Proposition
+      description: Comment l'extension pourrait-elle répondre à ce besoin ?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives envisagées
+      description: Autres solutions possibles ou solutions existantes.
+  - type: markdown
+    attributes:
+      value: |
+        Rappel : l'extension cible Ubuntu 26.04 / GNOME Shell 50.1 / Wayland et ne modifie pas le
+        raccourci `Super+V`.
